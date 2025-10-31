@@ -37,7 +37,7 @@
     "**/*.mts",
     ".next\\dev/types/**/*.ts",
     ".next\\dev/types/**/*.ts"
-  ],
+, "app/page.jsx", "app/layout.tsx"  ],
   "exclude": [
     "node_modules"
   ]
